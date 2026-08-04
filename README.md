@@ -26,7 +26,7 @@ const sanchetna = {
   launchedProjects: [
     "AI-Augmented MIS Copilot — Pharma Sales Reporting",
     "Pharma Analytics Query System — NL-to-SQL Dashboard",
-    "ESG-Driven Credit Evaluation Framework"
+    "Sustainability-Linked Credit Risk Framework"
   ],
   certifications: [
     "Applied Python for AI and Automation — SkillCourse",
@@ -48,7 +48,7 @@ const sanchetna = {
 
 An automated MIS reporting pipeline that turns raw pharma sales data into AI-generated executive summaries, with human-reviewed delivery, a Power BI dashboard, and an Excel/Power Query companion report.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sanchetna0403&repo=pharma-sales-ai-automation&theme=nord&border_color=1e3a8a&title_color=1e3a8a&icon_color=1e3a8a" />
+<img src="./assets/pharma-sales-ai-automation.png" width="80%" alt="AI-Augmented MIS Copilot dashboard preview"/>
 
 | Layer | Technology |
 |---|---|
@@ -63,7 +63,7 @@ An automated MIS reporting pipeline that turns raw pharma sales data into AI-gen
 
 A pharma distribution analytics dashboard with natural-language query support — ask questions in plain English and get instant KPI cards and charts, backed by a Power BI companion dashboard and Excel export.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sanchetna0403&repo=Pharma-Analytics-Query-System&theme=nord&border_color=1e3a8a&title_color=1e3a8a&icon_color=1e3a8a" />
+<img src="./assets/pharma-analytics-query-system.png" width="80%" alt="Pharma Analytics Query System preview"/>
 
 | Layer | Technology |
 |---|---|
@@ -74,11 +74,11 @@ A pharma distribution analytics dashboard with natural-language query support �
 
 🔗 **Code:** [github.com/sanchetna0403/Pharma-Analytics-Query-System](https://github.com/sanchetna0403/Pharma-Analytics-Query-System)
 
-#### 💳 ESG-Driven Credit Evaluation Framework
+#### 💳 Sustainability-Linked Credit Risk Framework
 
 An ESG-driven credit evaluation framework that analyzes financial and sustainability metrics of 500 recycling companies using SQL, Python, and Excel to support credit risk assessment and lending decisions.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sanchetna0403&repo=ESG-Driven-Credit-Evaluation-Framework&theme=nord&border_color=1e3a8a&title_color=1e3a8a&icon_color=1e3a8a" />
+<img src="./assets/sustainability-linked-credit-risk-framework.png" width="80%" alt="Sustainability-Linked Credit Risk Framework preview"/>
 
 | Layer | Technology |
 |---|---|
@@ -89,7 +89,7 @@ An ESG-driven credit evaluation framework that analyzes financial and sustainabi
 | Reporting | Microsoft Excel (KPI reports) |
 | Version Control | Git, GitHub |
 
-🔗 **Code:** [github.com/sanchetna0403/ESG-Driven-Credit-Evaluation-Framework](https://github.com/sanchetna0403/ESG-Driven-Credit-Evaluation-Framework)
+🔗 **Code:** [github.com/sanchetna0403/Sustainability-Linked-Credit-Risk-Framework](https://github.com/sanchetna0403/Sustainability-Linked-Credit-Risk-Framework)
 
 ---
 
